@@ -1,73 +1,71 @@
-# React + TypeScript + Vite
+# Bus Frontend - Reto Técnico FullStack 
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación frontend desarrollada con React, Vite y TypeScript para la visualización y consumo de la API de buses.
 
-Currently, two official plugins are available:
+---------------------------------------------------------
+1. FUNCIONALIDADES
+---------------------------------------------------------
+* Listado de buses: Visualización en tabla con paginación.
+* Detalle de bus: Consulta de información específica por ID.
+* Consumo de API: Integración con endpoints REST del backend.
+* Manejo de estado: Uso de hooks (`useState`, `useEffect`).
+* Experiencia de usuario: Interfaz simple y clara para navegación.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---------------------------------------------------------
+2. TECNOLOGÍAS UTILIZADAS
+---------------------------------------------------------
+* React 18+
+* TypeScript
+* Vite
+* Fetch API
 
-## React Compiler
+---------------------------------------------------------
+3. ESTRUCTURA DEL PROYECTO
+---------------------------------------------------------
+* components: Componentes reutilizables de la interfaz.
+* services: Funciones para consumo de la API.
+* types: Definición de interfaces TypeScript.
+* App.tsx: Componente principal de la aplicación.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---------------------------------------------------------
+4. REQUISITOS PREVIOS
+---------------------------------------------------------
+* Node.js 18 o superior.
+* npm o yarn.
 
-## Expanding the ESLint configuration
+---------------------------------------------------------
+5. CONFIGURACIÓN Y EJECUCIÓN
+---------------------------------------------------------
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Instalar dependencias:
+'$ npm install'
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Ejecutar la aplicación:
+'$ npm run dev'
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+La aplicación estará disponible en:
+http://localhost:5173
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---------------------------------------------------------
+6. CONFIGURACIÓN DE BACKEND
+---------------------------------------------------------
+Este frontend consume la API en:
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+http://localhost:8080
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+IMPORTANTE:
+Asegurarse de que el backend esté ejecutándose antes de iniciar el frontend.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---------------------------------------------------------
+7. SEGURIDAD
+---------------------------------------------------------
+El frontend consume endpoints protegidos con autenticación básica configurada en el backend.
+
+Credenciales de prueba:
+- Usuario: admin
+- Contraseña: 123456
+
+---------------------------------------------------------
+8. AUTOR
+---------------------------------------------------------
+Abner Fonseca
