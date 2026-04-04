@@ -12,17 +12,25 @@ function Pagination({
   onNext,
 }: PaginationProps) {
   return (
-    <div style={{ marginTop: "20px" }}>
-      <button onClick={onPrevious} disabled={page === 0}>
-        Anterior
+    <div className="pagination-container">
+      <button
+        className="secondary-button"
+        onClick={onPrevious}
+        disabled={page === 0}
+      >
+        ← Anterior
       </button>
 
-      <span style={{ margin: "0 12px" }}>
+      <div className="pagination-pill">
         Página {totalPages === 0 ? 0 : page + 1} de {totalPages}
-      </span>
+      </div>
 
-      <button onClick={onNext} disabled={page + 1 >= totalPages}>
-        Siguiente
+      <button
+        className="secondary-button"
+        onClick={onNext}
+        disabled={page + 1 >= totalPages}
+      >
+        Siguiente →
       </button>
     </div>
   );
