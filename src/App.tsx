@@ -8,7 +8,7 @@ import type { Bus } from "./types/bus";
 function App() {
   const [buses, setBuses] = useState<Bus[]>([]);
   const [page, setPage] = useState<number>(0);
-  const [size] = useState<number>(5);
+  const [size] = useState<number>(10);
   const [totalPages, setTotalPages] = useState<number>(0);
   const [loading, setLoading] = useState<boolean>(true);
   const [error, setError] = useState<string>("");
